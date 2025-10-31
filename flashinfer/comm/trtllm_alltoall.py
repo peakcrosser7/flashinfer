@@ -268,6 +268,7 @@ def get_comm_alltoall_module():
             slot_count,
             top_k,
         )
+        prepared_local_scales = prepared_local_scales.view(scales.dtype)
         return (
             prepared_local_expert_ids,
             prepared_local_scales,
